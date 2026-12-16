@@ -3,6 +3,7 @@ site_url: https://mbed-ce.dev
 repo_url: https://github.com/mbed-ce/mbed-os
 theme:
   name: material
+  custom_dir: overrides
   palette:
     primary: custom
   favicon: img/favicon.ico
@@ -24,3 +25,8 @@ markdown_extensions:
   - pymdownx.details
   - admonition
   - attr_list
+
+# Umami Analytics, per https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-analytics/#custom-site-analytics
+extra:
+  analytics:
+    provider: custom
